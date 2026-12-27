@@ -26,7 +26,7 @@ Measured on live Base mainnet x402 settlements against `x402.hydratrader.ai`:
 3. **Hard Spend Guardrails & Idempotency** — `--max-per-call` (default `$1.00`) and `--daily-cap` (default `$5.00`) are enforced **before** signing any x402 payment, backed by a persistent UTC daily ledger (`spend-ledger.json`) and async job cache (`jobs-cache.json`) so timeouts or retries never double-charge.
 4. **One-Shot Composite Workflows** — `scanned_pdf_to_json` and `recording_to_action_items` chain our stack behind the scenes and check worst-case workflow cost up front.
 5. **Context-Window Protection** — Long transcripts or multi-page OCR outputs exceeding `max_inline_chars` (default `12,000`) are automatically saved to `.md` and `.json` files on disk, returning a clean summary, speaker/page metadata, preview, and exact file paths.
-6. **Triple-Format Distribution** — Use it as an **MCP stdio server**, a **CLI** (`npx hydratrader-x402-mcp ...`), or a drop-in **`SKILL.md`**.
+6. **Triple-Format Distribution** — Use it as an **MCP stdio server**, a **CLI** (`npx github:mauinion/hydratrader-x402-mcp ...`), or a drop-in **`SKILL.md`**.
 
 ---
 
@@ -34,13 +34,13 @@ Measured on live Base mainnet x402 settlements against `x402.hydratrader.ai`:
 
 ### 1. Try it right now (no wallet required)
 ```bash
-npx -y hydratrader-x402-mcp demo
-npx -y hydratrader-x402-mcp inspect ./your-file.pdf
+npx -y github:mauinion/hydratrader-x402-mcp demo
+npx -y github:mauinion/hydratrader-x402-mcp inspect ./your-file.pdf
 ```
 
 ### 2. One-command wallet & MCP client setup
 ```bash
-npx -y hydratrader-x402-mcp init
+npx -y github:mauinion/hydratrader-x402-mcp init
 ```
 This creates a dedicated low-balance Base EOA wallet at `~/.config/hydratrader-x402-mcp/wallet.json` (`chmod 600`), prints your Base address to top up with `$2–$10` USDC (zero ETH gas required for x402 EIP-3009 signatures), and prints copy-paste configs for **Cursor**, **Claude Desktop**, and **Claude Code**.
 
@@ -54,7 +54,7 @@ This creates a dedicated low-balance Base EOA wallet at `~/.config/hydratrader-x
       "command": "npx",
       "args": [
         "-y",
-        "hydratrader-x402-mcp",
+        "github:mauinion/hydratrader-x402-mcp",
         "--max-per-call",
         "1.25",
         "--daily-cap",
@@ -67,7 +67,7 @@ This creates a dedicated low-balance Base EOA wallet at `~/.config/hydratrader-x
 
 **Claude Code:**
 ```bash
-claude mcp add hydratrader-x402 -- npx -y hydratrader-x402-mcp --max-per-call 1.25 --daily-cap 5.00
+claude mcp add hydratrader-x402 -- npx -y github:mauinion/hydratrader-x402-mcp --max-per-call 1.25 --daily-cap 5.00
 ```
 
 ---

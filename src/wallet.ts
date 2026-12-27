@@ -167,7 +167,7 @@ export function renderClientConfigs(configDir: string): {
         command: "npx",
         args: [
           "-y",
-          "hydratrader-x402-mcp",
+          "github:mauinion/hydratrader-x402-mcp",
           "--max-per-call",
           "1.00",
           "--daily-cap",
@@ -180,7 +180,7 @@ export function renderClientConfigs(configDir: string): {
   };
 
   const jsonStr = JSON.stringify(mcpObj, null, 2);
-  const claudeCode = `claude mcp add hydratrader-x402 -- npx -y hydratrader-x402-mcp --max-per-call 1.00 --daily-cap 5.00 --config-dir "${configDir}"`;
+  const claudeCode = `claude mcp add hydratrader-x402 -- npx -y github:mauinion/hydratrader-x402-mcp --max-per-call 1.00 --daily-cap 5.00 --config-dir "${configDir}"`;
 
   return {
     cursor: jsonStr,

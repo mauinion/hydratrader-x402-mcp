@@ -14,16 +14,16 @@ Use this skill whenever you need to:
 ## Zero-Wallet First Steps
 
 Before spending anything, you can run free tools with no wallet configured:
-1. `test_connection_and_demo` (or `npx hydratrader-x402-mcp demo`) — verifies live service health, HTTP 402 prices, and shows verified sample outputs.
-2. `inspect_pdf` (or `npx hydratrader-x402-mcp inspect ./file.pdf`) — classifies a local PDF in <100ms and tells you whether GPU OCR is actually needed.
-3. `estimate_cost_and_budget` (or `npx hydratrader-x402-mcp budget`) — shows route prices, live Base USDC balance, today's UTC spend, and remaining caps.
+1. `test_connection_and_demo` (or `npx github:mauinion/hydratrader-x402-mcp demo`) — verifies live service health, HTTP 402 prices, and shows verified sample outputs.
+2. `inspect_pdf` (or `npx github:mauinion/hydratrader-x402-mcp inspect ./file.pdf`) — classifies a local PDF in <100ms and tells you whether GPU OCR is actually needed.
+3. `estimate_cost_and_budget` (or `npx github:mauinion/hydratrader-x402-mcp budget`) — shows route prices, live Base USDC balance, today's UTC spend, and remaining caps.
 
 ## One-Command Setup (MCP or CLI)
 
 ```bash
 # Create a dedicated low-balance Base EOA wallet (~/.config/hydratrader-x402-mcp/wallet.json, 0600)
 # and print ready-to-paste configs for Cursor, Claude Desktop, and Claude Code:
-npx hydratrader-x402-mcp init
+npx github:mauinion/hydratrader-x402-mcp init
 ```
 
 ## Recommended Tool Routing

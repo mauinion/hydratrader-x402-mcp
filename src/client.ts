@@ -135,7 +135,7 @@ export class HydraTraderClient {
     if (!wallet) {
       throw new Error(
         "No Base USDC wallet configured for paid x402 calls. " +
-          "Run `npx hydratrader-x402-mcp init` to create a dedicated local wallet (or set X402_PRIVATE_KEY), " +
+          "Run `npx github:mauinion/hydratrader-x402-mcp init` to create a dedicated local wallet (or set X402_PRIVATE_KEY), " +
           "fund it with a few dollars of USDC on Base, and retry."
       );
     }

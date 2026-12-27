@@ -101,7 +101,7 @@ export function createMcpServer(config: AppConfig, clientOverride?: HydraTraderC
           wallet_address: wallet?.address ?? null,
           next_step_if_no_wallet: wallet
             ? null
-            : "Run `npx hydratrader-x402-mcp init` to create a local Base wallet and fund it with a few dollars of USDC.",
+            : "Run `npx github:mauinion/hydratrader-x402-mcp init` to create a local Base wallet and fund it with a few dollars of USDC.",
           live_checks: {
             health,
             ready,
