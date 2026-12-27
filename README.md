@@ -1,8 +1,14 @@
 # hydratrader-x402-mcp
 
-**Pay-per-call GPU OCR, speaker-diarized audio transcription, and schema-verified document extraction for AI agents — zero API keys, zero monthly subscriptions, built-in spend guardrails.**
+**Free $0 local digital PDF extractor for Cursor and Claude — only pays $0.75 for GPU OCR when a PDF is actually scanned.** Hard **`--max-per-call`** and **`--daily-cap`** spend guardrails stop payments before they exceed your limits.
+
+Also includes pay-per-call speaker-diarized audio transcription and schema-verified document extraction for AI agents — zero API keys, zero monthly subscriptions.
 
 Ships from one repo as an **MCP Server**, a **standalone CLI**, and a drop-in **`SKILL.md`** powered by [`https://x402.hydratrader.ai`](https://x402.hydratrader.ai) on **Base USDC (x402 v2)**.
+
+![Terminal demo showing live HTTP 402 prices, benchmark receipts, and a free local PDF check](assets/demo.gif)
+
+Try it without a wallet: `npx -y github:mauinion/hydratrader-x402-mcp demo`
 
 ---
 
