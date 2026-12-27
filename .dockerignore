@@ -1,0 +1,24 @@
+# Dependencies and build output are produced inside the image
+node_modules
+dist
+dist-test
+
+# VCS and tooling
+.git
+.gitignore
+.github
+
+# Secrets and local state
+.env
+.env.*
+wallet.json
+spend-ledger.json
+jobs-cache.json
+hydratrader-outputs
+
+# Misc
+*.log
+.DS_Store
+coverage
+Dockerfile
+.dockerignore
