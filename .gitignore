@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-test/
+.env
+.env.*
+*.log
+hydratrader-outputs/
+wallet.json
+spend-ledger.json
+jobs-cache.json
+.DS_Store

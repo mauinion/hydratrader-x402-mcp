@@ -1,0 +1,29 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      maxPerCallUsd:
+        type: number
+        default: 1.0
+        description: Hard per-call spend cap in USD before signing any x402 payment.
+      dailyCapUsd:
+        type: number
+        default: 5.0
+        description: Hard UTC daily spend cap in USD enforced via persistent local ledger.
+      x402PrivateKey:
+        type: string
+        description: Optional Base mainnet EOA private key (0x...). Leave empty for free zero-wallet inspection & demo mode.
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: [
+        "-y",
+        "hydratrader-x402-mcp",
+        "--max-per-call",
+        String(config.maxPerCallUsd ?? 1.0),
+        "--daily-cap",
+        String(config.dailyCapUsd ?? 5.0)
+      ],
+      env: config.x402PrivateKey ? { X402_PRIVATE_KEY: config.x402PrivateKey } : {}
+    })

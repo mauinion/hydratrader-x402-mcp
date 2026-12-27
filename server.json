@@ -1,0 +1,60 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.mauinion/hydratrader-x402-mcp",
+  "description": "Pay-per-call GPU OCR, audio transcription/diarization, and schema-verified document extraction on Base USDC via x402 — zero API keys, smart PDF pre-flight routing, and built-in spend guardrails.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mauinion/hydratrader-x402-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registry_type": "npm",
+      "identifier": "hydratrader-x402-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "package_arguments": [
+        {
+          "type": "named",
+          "name": "--max-per-call",
+          "description": "Hard per-call USD spend cap (default 1.00)",
+          "is_required": false
+        },
+        {
+          "type": "named",
+          "name": "--daily-cap",
+          "description": "Hard UTC daily USD spend cap (default 5.00)",
+          "is_required": false
+        },
+        {
+          "type": "named",
+          "name": "--config-dir",
+          "description": "Wallet and spend ledger directory",
+          "is_required": false
+        }
+      ],
+      "environment_variables": [
+        {
+          "name": "X402_PRIVATE_KEY",
+          "description": "Optional Base EOA private key (otherwise loaded from ~/.config/hydratrader-x402-mcp/wallet.json)",
+          "is_required": false,
+          "is_secret": true
+        },
+        {
+          "name": "X402_MAX_PER_CALL_USD",
+          "description": "Hard per-call spend cap in USD (default 1.00)",
+          "is_required": false,
+          "is_secret": false
+        },
+        {
+          "name": "X402_DAILY_CAP_USD",
+          "description": "Hard UTC daily spend cap in USD (default 5.00)",
+          "is_required": false,
+          "is_secret": false
+        }
+      ]
+    }
+  ]
+}

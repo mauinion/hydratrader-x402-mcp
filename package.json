@@ -1,0 +1,65 @@
+{
+  "name": "hydratrader-x402-mcp",
+  "version": "0.1.0",
+  "description": "MCP server, CLI, and agent skill for HydraTrader x402 paid GPU OCR, audio transcription/diarization, and schema-verified document extraction on Base USDC — zero API keys, built-in spend guardrails, and smart PDF pre-flight routing.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mauinion/hydratrader-x402-mcp.git"
+  },
+  "homepage": "https://github.com/mauinion/hydratrader-x402-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/mauinion/hydratrader-x402-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "x402",
+    "ocr",
+    "pdf",
+    "transcription",
+    "diarization",
+    "whisper",
+    "docling",
+    "base",
+    "usdc",
+    "ai-agents"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "hydratrader-x402-mcp": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "smithery.yaml"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "@x402/core": "^2.25.0",
+    "@x402/evm": "^2.25.0",
+    "@x402/fetch": "^2.25.0",
+    "unpdf": "^1.8.1",
+    "viem": "^2.23.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
