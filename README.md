@@ -1,5 +1,7 @@
 # hydratrader-x402-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mauinion-hydratrader-x402-mcp-53aec065/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mauinion-hydratrader-x402-mcp-53aec065)
+
 **Pay-per-call GPU OCR, speaker-diarized audio transcription, and schema-verified document extraction for AI agents — zero API keys, zero monthly subscriptions, built-in spend guardrails.**
 
 Ships from one repo as an **MCP Server**, a **standalone CLI**, and a drop-in **`SKILL.md`** powered by [`https://x402.hydratrader.ai`](https://x402.hydratrader.ai) on **Base USDC (x402 v2)**.
